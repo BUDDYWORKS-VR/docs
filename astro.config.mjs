@@ -19,6 +19,11 @@ export default defineConfig({
 			description: 'All the details you could ever need.',
 			// Builds the per-page Discord Components V2 link embed.
 			routeMiddleware: './src/routeData.ts',
+			// Dark-only: drop the theme picker and the script that applies a light theme.
+			components: {
+				ThemeProvider: './src/components/ThemeProvider.astro',
+				ThemeSelect: './src/components/ThemeSelect.astro',
+			},
 			head: [
 				{ tag: 'meta', attrs: { name: 'theme-color', content: '#FDDA0D' } },
 				{ tag: 'meta', attrs: { property: 'og:image', content: 'https://docs.buddyworks.wtf/og-image.png' } },
