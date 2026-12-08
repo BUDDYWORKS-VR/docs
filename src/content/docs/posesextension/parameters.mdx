@@ -13,7 +13,7 @@ Poses Extension offers the following ways to interact with it in your own logic:
 ##### Read/Write
 | Parameter         | Type           | Description                                                                                     |
 |-------------------|----------------|-------------------------------------------------------------------------------------------------|
-| **PE/Set**        | Int            | Currently selected pose bank. Use this to check whenever PE is active. 0 = Inactive, >0 = Active. |
+| **PE/Set**        | Int            | Currently selected pose bank. Use this to check whether PE is active. 0 = Inactive, >0 = Active. |
 | **PE/Reset**      | Trigger/Bool   | Will reset PE completely. Use with conflicting assets.                                         |
 
 ##### Read only
@@ -21,11 +21,7 @@ Poses Extension offers the following ways to interact with it in your own logic:
 |--------------------------|--------|-------------------------------------------------------------------------------------------------|
 | **PE/API/isActive**      | Bool   | Returns true if PE is active.                                                                  |
 | **PE/API/isInstalled**   | Bool   | Returns true if PE is installed. Use this in your own asset to detect PE presence.            |
-| **PE/API/currentState**  | Int    | Returns a value based on what PE is currently doing.                                          |
-|                          |        | 0 = Inactive                                                                                   |
-|                          |        | 1 = Active (No ViewAdjust)                                                                     |
-|                          |        | 2 = Active (ViewAdjust)                                                                         |
-|                          |        | 3 = Disengaging                                                                                 |
+| **PE/API/currentState**  | Int    | Returns a value based on what PE is currently doing.<br/>0 = Inactive<br/>1 = Active (No ViewAdjust)<br/>2 = Active (ViewAdjust)<br/>3 = Disengaging |
 
 ## Built-In Parameters
 <Aside type="caution">Parameters that are not defined in the API above may change at any point without warning.  

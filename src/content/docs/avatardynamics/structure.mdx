@@ -2,12 +2,11 @@
 title: BUDDYWORKS Avatar Dynamics - Structure
 description: Free and simple avatar dynamics!
 ---
-import { Aside } from '@astrojs/starlight/components';
 
 ### FX Controller
 #### Effect Layers
 ![Structure of the effect layers, they are the same for both noseboop and headpat.](./img/003.webp)  
-The controller makes heavy use of isLocal assumptions and will work different based on who is running it.  
+The controller makes heavy use of isLocal assumptions and will work differently based on who is running it.  
 
 **User (you):** Process contact-checks, run the animation for yourself and also set the parameter *AD/Noseboop* or *AD/Headpat* to true for a brief time.  
 
@@ -26,14 +25,14 @@ This is processed separately to ensure that you and remote players hear the same
 ##### Main Parameters [synced or unsynced]
 | Parameter         | Type   | Description                                                                                     |
 |-------------------|--------|-------------------------------------------------------------------------------------------------|
-| **AD/Noseboop**   | Bool   | Whenever the nose is booped. SFX listens to this value.                                        |
-| **AD/Headpat**    | Bool   | Whenever the head is pat.                                                                        |
+| **AD/Noseboop**   | Bool   | Whether the nose is booped. SFX listens to this value.                                          |
+| **AD/Headpat**    | Bool   | Whether the head is patted.                                                                      |
 | **AD/Random**      | Int    | Used to select the audio clip for noseboops.                                                  |
 
 ##### Support Parameters [always unsynced]
 | Parameter                     | Type   | Description                                                                                     |
 |-------------------------------|--------|-------------------------------------------------------------------------------------------------|
-| **AD/Safety/Noseboop**        | Bool   | Determines whenever Nosebooping should work or not.                                            |
-| **AD/Safety/Headpat**         | Bool   | Determines whenever Headpats should work or not.                                               |
-| **AD/Safety/AllowSelf**       | Bool   | Controls whenever you can interact with yourself.                                              |
+| **AD/Safety/Noseboop**        | Bool   | Determines whether Nosebooping should work or not.                                            |
+| **AD/Safety/Headpat**         | Bool   | Determines whether Headpats should work or not.                                               |
+| **AD/Safety/AllowSelf**       | Bool   | Controls whether you can interact with yourself.                                              |
 
