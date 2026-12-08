@@ -1,6 +1,7 @@
 ---
 title: BUDDYWORKS Docs
 description: All the details you could ever need.
+preview: "Start here: find the docs for Avatar Framework, Avatar Scene, Poses Extension, Expressions Extension, Toolbox and Avatar Dynamics."
 ---
 
 ## Welcome to our documentation page.
