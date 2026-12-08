@@ -2,9 +2,6 @@
 title: BUDDYWORKS Poses Extension - Action Controller
 description: VRChat Pose System for everybody~
 ---
-import { Aside } from '@astrojs/starlight/components';
-
-
 ### Action Layers
 
 - **BUDDYWORKS Poses Extension - Poses&Dances:** Main layer for pose and emote logic.
@@ -16,7 +13,7 @@ import { Aside } from '@astrojs/starlight/components';
 ![BUDDYWORKS Poses Extension main action logic.](./img/003.webp)  
 
 By default, PE will be inactive and wait for any kind of input.  
-Whenever PE/Set is greater than 0, the layer will advance to *Warmup*, which is responsible to put the avatar in a posable state. The warmup transition is forked, depending on whenever Eyelook is engaged or not. The difference is whenever eyes should be included in pose space or not.  
+Whenever PE/Set is greater than 0, the layer will advance to *Warmup*, which is responsible for putting the avatar in a posable state. The warmup transition is forked, depending on whether Eyelook is engaged or not. The difference is whether eyes should be included in pose space or not.  
 The track fork allows experimental partial tracking while posing.
 
 Once that is done, we move on to the state selected with PE/Set. Dances and Poses are treated the same here, only difference being how they use the PE/Float value.
@@ -32,7 +29,7 @@ Each state machine contains a normal and a mirrored pose of each category's bank
 
 **Restore** re-engages tracking, essentially reversing changes done in **Warmup**
 
-You can introduce your own poses and dances using the prefab, more on that in the [Modding Section](/posesextension/modding).
+You can introduce your own poses and dances using the prefab, more on that in the [Modding Section](/posesextension/modding/).
 
 #### Support Logic A
 ![BUDDYWORKS Poses Extension support layer A, doing various parameter-driving tasks.](./img/004.webp)  
@@ -59,7 +56,7 @@ It will only select the native pose banks.
 
 **Eyelook Migration Logic**  
 Helper logic to migrate your current pose between enabled and disabled eyelook.  
-As PE works in two different pose spaces depending on whenever Eyelook is active or not, PE needs to be reengaged to go through the correct branch. This would reset your current selected pose bank, which this writes back to make the migration more seamless.
+As PE works in two different pose spaces depending on whether Eyelook is active or not, PE needs to be reengaged to go through the correct branch. This would reset your current selected pose bank, which this writes back to make the migration more seamless.
 
 #### Support Logic B
 ![BUDDYWORKS Poses Extension support layer B, interfacing with layer A.](./img/005.webp) 

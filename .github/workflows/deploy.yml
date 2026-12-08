@@ -14,6 +14,11 @@ permissions:
   pages: write
   id-token: write
 
+# One deployment at a time; a newer push queues behind the running one instead of racing it.
+concurrency:
+  group: pages
+  cancel-in-progress: false
+
 jobs:
   build:
     runs-on: ubuntu-latest
