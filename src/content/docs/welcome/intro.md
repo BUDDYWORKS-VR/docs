@@ -1,8 +1,6 @@
 ---
 title: BUDDYWORKS Docs
 description: All the details you could ever need.
-banner:
-  content: These docs are deprecated. The current docs live at <a href="https://docs.buddyworks.wtf">docs.buddyworks.wtf</a>.
 ---
 
 ## Welcome to our documentation page.

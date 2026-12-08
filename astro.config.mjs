@@ -4,7 +4,7 @@ import starlightImageZoom from 'starlight-image-zoom'
 
 // https://astro.build/config
 export default defineConfig({
-	site: 'https://docs-old.buddyworks.wtf',
+	site: 'https://docs.buddyworks.wtf',
 	redirects: {
 		'/posesextension/interface': '/posesextension/parameters/',
 	},
@@ -22,14 +22,14 @@ export default defineConfig({
 					tag: 'meta',
 					attrs: {
 						name: 'og:image',
-						content: 'https://docs-old.buddyworks.wtf/og-image.png',
+						content: 'https://docs.buddyworks.wtf/og-image.png',
 					}
 				},
 				{
 					tag: 'meta',
 					attrs: {
 						name: 'twitter:image',
-						content: 'https://docs-old.buddyworks.wtf/og-image.png',
+						content: 'https://docs.buddyworks.wtf/og-image.png',
 					}
 				}
 			],
