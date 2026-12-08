@@ -17,14 +17,14 @@ export default defineConfig({
 			tableOfContents: { minHeadingLevel: 1, maxHeadingLevel: 5 },
 			favicon: '/favicon.ico',
 			description: 'All the details you could ever need.',
+			// Builds the per-page Discord Components V2 link embed.
+			routeMiddleware: './src/routeData.ts',
 			head: [
-				{
-					tag: 'meta',
-					attrs: {
-						name: 'og:image',
-						content: 'https://docs.buddyworks.wtf/og-image.png',
-					}
-				},
+				{ tag: 'meta', attrs: { name: 'theme-color', content: '#FDDA0D' } },
+				{ tag: 'meta', attrs: { property: 'og:image', content: 'https://docs.buddyworks.wtf/og-image.png' } },
+				{ tag: 'meta', attrs: { property: 'og:image:type', content: 'image/png' } },
+				{ tag: 'meta', attrs: { property: 'og:image:width', content: '1200' } },
+				{ tag: 'meta', attrs: { property: 'og:image:height', content: '630' } },
 				{
 					tag: 'meta',
 					attrs: {
