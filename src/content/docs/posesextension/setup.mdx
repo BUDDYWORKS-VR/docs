@@ -1,55 +1,44 @@
 ---
 title: BUDDYWORKS Poses Extension - Setup
-description: Locomotion-agnostic pose framework.
+description: VRChat Pose System for everybody~
 ---
 import { Aside } from '@astrojs/starlight/components';
 
 ### Setup
-
-Setup is easy, just add the prefab to your avatar and you are ready to go!
+Setup is easy, just add the prefab to your avatar and you are ready to go! The prefabs can be spawned into the hierarchy using the toolbar menu.
 
 ![The prefabs, among other things can be spawned into the hierarchy using the toolbar menu.](./img/001.webp)  
 
+There are two variants of the prefab, pick the one matching the tool you use:
+- **Spawn Standalone Prefab... [VRCFury]**
+- **Spawn Standalone Prefab... [ModularAvatar]**
 
-### Which version to pick?
-As you might have seen, there are a couple options to choose from:
-- **Spawn Standalone Prefab... [VRCFury]:** The full version of Poses Extension.
-- **Spawn GGL-Variant Prefab... [VRCFury]:** A variant of Poses Extension for GoGo Loco
-
-To save parameter space in GoGo Loco setups, the GGL-Variant will make use of existing GGL parameters, specifically Go/Float and Go/VRCEmote. This makes Poses Extension free to use, but adds a breaking point whenever GoGo Loco does any major changes.  
-Also, the GGL-Variant does not include all features Standalone does, please keep that in mind.
-
-Please assume that Poses Extension GGL-Variant will only work with the latest version of GoGo Loco. Any other release MIGHT work, but is not supported.
-
-<Aside>The regular version will work in any case, even in a setup with GoGo Loco.</Aside>
+<Aside type="caution" title="Important">
+- Make sure the prefab is **on** your avatar, not in the root of the scene.
+- If you use GoGo Loco, make sure that the Poses Extension prefab comes **after** the GoGo Loco prefab, by order.
+</Aside>
 
 ### And the other options?
-
 #### Spawn GoGo Loco...
 These two options allow you to spawn in the regular GoGo Loco VRCFury prefabs.  
 These options exist for convenience.
 
 If you want to be able to fly with GoGo Loco, you pick the "Beyond" version, else use the "All" one.
 
-#### Settings
-<table>
-	<tr>
-		<td>![Sync tab in settings window, allowing you to change the sync state of each PE component.](./img/009.webp)</td>
-		<td>![Other tab in settings window, allowing modification of various PE modifiers.](./img/010.webp)</td>
-	</tr>
-</table>
-Poses Extension comes with an settings window you can access through the Toolbar menu. *(BUDDYWORKS -> Poses Extension -> Settings...)*  
-  
-**Sync:** Change what syncs to other players. Features will still work locally.  
-**Other:** Adjust certain modifiers to your needs.
+The remaining entries are informative and won't do anything when clicked.
 
+#### Settings
+Settings have moved from the toolbar menu onto the prefab itself. Click on the Poses Extension prefab in your hierarchy to see its options in the inspector. They are unique to each instance of the prefab and are applied on-build.
+
+**Sync:** Change what syncs to other players. Features will still work locally.  
+**Modding:** Add your own pose and dance data, see [Modding](/posesextension/modding/).  
+**Other:** Adjust certain modifiers to your needs.
 
 ### Some items are greyed out!
 PE performs checks to ensure that the necessary component is present in your project.  
 If an option is greyed out, you are missing the dependency needed for that option in your project.  
 
-![Toolbar menus that are greyed out are missing their dependencies.](./img/002.webp)  
-
 ### Checks  
 VRCFury = Is package `com.vrcfury.vrcfury` present?  
-GoGo Loco = Do the GoGo Loco VRCFury prefabs exist in your project? Checks by GUID. Dynamically adjusts based on your GoGo Loco version since GoGo Loco 1.8.5.  
+Modular Avatar = Is package `nadena.dev.modular-avatar` present?  
+GoGo Loco = Do the GoGo Loco VRCFury prefabs exist in your project?  

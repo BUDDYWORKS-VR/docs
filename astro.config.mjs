@@ -5,6 +5,9 @@ import starlightImageZoom from 'starlight-image-zoom'
 // https://astro.build/config
 export default defineConfig({
 	site: 'https://docs-old.buddyworks.wtf',
+	redirects: {
+		'/posesextension/interface': '/posesextension/parameters/',
+	},
 	integrations: [
 		starlight({
 			plugins: [starlightImageZoom({
@@ -75,12 +78,11 @@ export default defineConfig({
 					items: [
 						// Each item here is one entry in the navigation menu.
 						{ label: 'Getting started', link: '/posesextension/intro/' },
-						{ label: 'Installation', link: '/posesextension/setup/' },
-						{ label: 'Parameters', link: '/posesextension/parameters/' },
 						{ label: 'Components', link: '/posesextension/components'},
-						{ label: 'Action Controller', link: '/posesextension/action/' },
-						{ label: 'Interface', link: '/posesextension/interface/' },
+						{ label: 'Installation', link: '/posesextension/setup/' },
 						{ label: 'Modding', link: '/posesextension/modding/' },
+						{ label: 'Parameters & API', link: '/posesextension/parameters/' },
+						{ label: 'Action Controller', link: '/posesextension/action/' },
 					],
 				},
 				{
