@@ -10,6 +10,7 @@ export default defineConfig({
 	trailingSlash: 'always',
 	redirects: {
 		'/posesextension/interface/': '/posesextension/parameters/',
+		'/framework/doc2/': '/framework/readme/',
 	},
 	integrations: [
 		starlight({
@@ -52,6 +53,7 @@ export default defineConfig({
 						{ label: 'Installation', link: '/framework/setup/' },
 						{ label: 'Menu Structure', link: '/framework/structure-menu/' },
 						{ label: 'FX Structure', link: '/framework/structure-fx/' },
+						{ label: 'Readme', link: '/framework/readme/' },
 					],
 				},
 				{

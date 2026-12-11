@@ -1,6 +1,6 @@
 ---
-title: BUDDYWORKS Docs
-description: All the details you could ever need.
+title: Asset Overview
+description: "Start here: an overview of every BUDDYWORKS asset with documentation, from Avatar Framework to Poses Extension, and where to ask questions."
 preview: "Start here: find the docs for Avatar Framework, Avatar Scene, Poses Extension, Expressions Extension, Toolbox and Avatar Dynamics."
 ---
 

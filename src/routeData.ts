@@ -89,11 +89,8 @@ export const onRequest = defineRouteMiddleware((context) => {
 	const { title, description } = route.entry.data;
 
 	const group = findGroup(route.sidebar);
-	// "BUDDYWORKS Poses Extension - Setup" -> "Poses Extension · Setup"
-	const heading =
-		group && title.startsWith(`BUDDYWORKS ${group.label}`)
-			? title.replace(/^BUDDYWORKS\s+/, '').replace(/\s+-\s+/g, ' · ')
-			: title;
+	// "Poses Extension - Setup" -> "Poses Extension · Setup"
+	const heading = group && title.startsWith(group.label) ? title.replace(/\s+-\s+/g, ' · ') : title;
 
 	// Hand-written `preview:` frontmatter wins, then a splash page's hero tagline,
 	// else an excerpt of the page itself.
