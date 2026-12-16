@@ -1,7 +1,7 @@
 ---
 title: Poses Extension - Components
-description: "The components of Poses Extension: posing, height adjust, mirror, and the optional view, hand and head adjust features for VRChat avatars."
-preview: "The parts that make up Poses Extension: posing itself, plus Height Adjust, Mirror, and View, Hand and Head Adjust."
+description: "The components of Poses Extension: posing, height adjust, mirror, and the optional view, hand, head, tilt and offset adjust features for VRChat avatars."
+preview: "The parts that make up Poses Extension: posing itself, plus Height Adjust, Mirror, and View, Hand, Head, Tilt and Offset Adjust."
 ---
 import { Card, CardGrid } from '@astrojs/starlight/components';
 
@@ -14,4 +14,6 @@ Along with the posing itself, PE consists of a few sub-components that work addi
 	<Card title="View Adjust">Optional component that allows you to adjust the direction your avatar is looking.</Card>
 	<Card title="Hand Adjust">Optional component that can be used to override the current pose's gesture.</Card>
 	<Card title="Head Adjust">Optional component that gives head move and tilt options for all poses.</Card>
+	<Card title="Tilt Adjust">Optional component that tilts the whole pose left and right, and since PE 8 also forwards and backwards.</Card>
+	<Card title="Offset Adjust">Optional component that lets you offset the arms of the current pose, moving them in, out and sideways.</Card>
 </CardGrid>
