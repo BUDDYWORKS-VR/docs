@@ -32,4 +32,9 @@
   @view-transition {
     navigation: auto;
   }
+
+  /* 50% faster than the browser's default 250ms crossfade. */
+  ::view-transition-group(*) {
+    animation-duration: 167ms;
+  }
 }
