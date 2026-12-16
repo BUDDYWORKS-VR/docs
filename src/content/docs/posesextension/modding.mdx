@@ -1,6 +1,6 @@
 ---
 title: Poses Extension - Modding
-description: "Add a custom pose bank and up to three custom dances to Poses Extension from the prefab's Modding tab, with tips for setting up pose clips."
+description: "Add a custom pose bank and up to three custom dances to Poses Extension, and build your own posebank from pose clips with the Posebank Creator."
 ---
 import { Aside } from '@astrojs/starlight/components';
 
@@ -26,7 +26,11 @@ Poses need to be provided the Poses Extension-way: A single animation clip, cont
 
 ![Each frame on the timeline represents a full pose.](./img/012.webp)  
 
-If you want to have a smooth loop similar to the integrated poses, make sure that your first and last pose are the same.
+The easiest way to get such a clip is the **Posebank Creator** below. If you build the clip by hand and want a smooth loop similar to the integrated poses, make sure that your first and last pose are the same.
+
+<Aside type="caution">
+Keep a posebank at 128 poses or fewer, loop pose included. The pose selection is synced in steps of 1/127, so with more poses some sit closer together than one sync step and other players can't land on all of them. This applies to posebanks built by hand as well as to ones made with the Posebank Creator.
+</Aside>
 
 <Aside title="Useful Notes">
 - One pose per keyframe.
@@ -37,6 +41,23 @@ If you want to have a smooth loop similar to the integrated poses, make sure tha
 
 Your pose bank animation clip should be set up like this for best results:  
 ![Your pose bank animation clip should match these import settings, else you may get weird offsets and wrong behavior when scrolling poses.](./img/007.webp)  
+
+### Posebank Creator
+New in PE 8, the Posebank Creator merges your pose clips into a ready-to-use posebank. Open it from the toolbar menu via **BUDDYWORKS > Poses Extension > Create Custom Posebank**.
+
+![The Posebank Creator window with a list of pose clips and posebanks, the pose count of each, the Loop Posebank option and the merge button.](./img/013.webp)  
+
+1. Drag your pose clips or posebanks into the window. Each entry shows how many poses it contributes.
+2. Reorder the entries by dragging their handles. The order of the list is the order of the poses in the posebank.
+3. Leave **Loop Posebank** ticked, so the first pose is added again at the end and the posebank loops seamlessly.
+4. Click **Merge Poses & Save as...** and save the posebank somewhere in /Assets/.
+5. Slot the saved clip into the **Posebank** field of the prefab's Modding tab.
+
+Single pose clips count as one pose. Clips that already contain several poses, like an existing posebank, are split into their individual poses, so you can combine and extend posebanks. Poses held over several keyframes count only once, and the loop pose at the end of a posebank is dropped before merging.
+
+The merged clip runs at 60 FPS with one pose per frame. Every pose gets a key for every property, even ones its own clip doesn't animate. Without that, a property animated only on a few poses far apart in the posebank would blend across all the unrelated poses in between.
+
+If a posebank would have more than 128 poses, the Posebank Creator warns you before merging, see the caution under [Custom Poses](#custom-poses). If you get this warning unexpectedly, one of your clips is probably a regular animation rather than a pose or posebank.
 
 ### Custom Dances
 Just slot your dance animations into the three provided dance slots of the prefab's Modding tab, and you should be good to go.
